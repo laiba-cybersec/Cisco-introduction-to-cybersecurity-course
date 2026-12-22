@@ -49,5 +49,5 @@ breach activity solved real world example.
 <img width="1366" height="768" alt="Screenshot (133)" src="https://github.com/user-attachments/assets/b827fd0c-1bfb-4a61-83b2-10446913f74c" />
 
 ## Next Step
-Start **Module 2: Attacks, Concepts and Techniques** (`2.1. Analyzing a Cyber Attack`).
-![Introduction to cybersurity ](module-2-attacks-concepts-tecniques.md)
+Start **Module 2: Attacks, Concepts and Techniques** 
+[Introduction to cybersurity ](module-2-attacks-concepts-techniques.md)
