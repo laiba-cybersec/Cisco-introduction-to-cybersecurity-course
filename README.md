@@ -2,7 +2,7 @@
 
 ## Course Navigation
 * **Modules & Sections:** Move through lessons sequentially using Next/Previous controls or the curriculum menu.
-* **Labs & Checks:** Complete embedded activities, knowledge checks, and Packet Tracer labs in order.
+* * Checks:** Complete embedded activities, knowledge checks.
 * **Progress Tracking:** Monitor completed modules, scores, and readiness in the course dashboard.
 
 ## Knowledge Base Baseline
@@ -18,7 +18,7 @@
 
 # Module 1: Introduction to Cybersecurity
 
-**Status:** Completed (100%) | **Labs:** None | **1.6. Quiz Score:** 90% (Passed)
+**Status:** Completed (100%) | **Labs:** Guided pdf | **1.6. Quiz Score:** 90% (Passed)
 <img width="1366" height="768" alt="Screenshot (137)" src="https://github.com/user-attachments/assets/5537310f-87e0-4b52-a9bc-b240e8c62472" />
 
 ## Overview
@@ -44,6 +44,7 @@ Covers foundational cybersecurity concepts: protecting individuals, organization
 * **Q8 (White hat motivation):** Identifying weaknesses in networks and systems to improve security.
 
 ## Screenshots & Example
+breach activity solved real world example.
 <img width="1366" height="768" alt="Screenshot (128)" src="https://github.com/user-attachments/assets/f090d191-236f-4a5c-9ec6-9c1b6f67200c" />
 <img width="1366" height="768" alt="Screenshot (133)" src="https://github.com/user-attachments/assets/b827fd0c-1bfb-4a61-83b2-10446913f74c" />
 
