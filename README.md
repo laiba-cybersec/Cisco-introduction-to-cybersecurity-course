@@ -2,7 +2,7 @@
 
 ## Course Navigation
 * **Modules & Sections:** Move through lessons sequentially using Next/Previous controls or the curriculum menu.
-* * Checks:** Complete embedded activities, knowledge checks.
+  **Activities & Checks:** Complete embedded activities, knowledge checks.
 * **Progress Tracking:** Monitor completed modules, scores, and readiness in the course dashboard.
 
 ## Knowledge Base Baseline
@@ -50,4 +50,5 @@ breach activity solved real world example.
 
 ## Next Step
 Start **Module 2: Attacks, Concepts and Techniques** 
+Note: Each module links to the next one at the bottom of this page*
 [Introduction to cybersurity ](module-2-attacks-concepts-techniques.md)
