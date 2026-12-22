@@ -50,4 +50,4 @@ breach activity solved real world example.
 
 ## Next Step
 Start **Module 2: Attacks, Concepts and Techniques** (`2.1. Analyzing a Cyber Attack`).
-[Introduction to cybersurity ](module-2-attacks-concepts-tecniques.md)
+![Introduction to cybersurity ](module-2-attacks-concepts-tecniques.md)
