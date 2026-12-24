@@ -22,4 +22,4 @@
 
 
 ## Next Step
-- **[Introduction to Cybersecurity: Course Final Exam](course-final-exam-with-certificate.md)
+- **[Introduction to Cybersecurity: Course Final Exam with Certificate](course-final-exam-with-certificate.md)
