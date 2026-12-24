@@ -1,4 +1,4 @@
-<img width="1366" height="768" alt="Screenshot (155)" src="https://github.com/user-attachments/assets/869dd97e-d747-4b5f-9fa1-3dd5827f61d5" />## Introduction to cybersecurity
+
 # Module 3: Protecting your Data and Privacy
 
 **Course:** Cisco Networking Academy — Introduction to Cybersecurity (Ver. 3.0)  
