@@ -28,4 +28,4 @@
 
 
 ## Next Module
-- **[Module 5: Will Your Future Be in Cybersecurity?](../module-5-will-your-future-be-in-cybersecurity/README.md)**
+- **[Module 5: Will Your Future Be in Cybersecurity?](module-5-will-your-future-be-in-cybersecurity.md)
