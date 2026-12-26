@@ -50,6 +50,7 @@ Course completion notes covering Modules 1–5 and the Course Final Exam (no Q&A
 
 ## Achievement  
 <img width="1366" height="768" alt="Screenshot (175)" src="https://github.com/user-attachments/assets/6eeb1ad4-60ec-4056-9bed-9d7a20a0378f" />
+
 ## Achievement  
 <img width="1366" height="768" alt="Screenshot (176)" src="https://github.com/user-attachments/assets/29a23507-2835-43dc-b5b5-52a68dfdd981" />
 
