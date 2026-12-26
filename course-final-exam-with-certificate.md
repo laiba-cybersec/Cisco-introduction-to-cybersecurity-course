@@ -47,3 +47,20 @@ Course completion notes covering Modules 1–5 and the Course Final Exam (no Q&A
 - **Result:** **87%** — Passed and completed on [Cisco Networking Academy]
 - <img width="1366" height="768" alt="Screenshot (173)" src="https://github.com/user-attachments/assets/6158dc8e-e8c5-436e-ae46-4ce9eaf133f2" />
 
+
+## Achievement  
+<img width="1366" height="768" alt="Screenshot (175)" src="https://github.com/user-attachments/assets/6eeb1ad4-60ec-4056-9bed-9d7a20a0378f" />
+## Achievement  
+<img width="1366" height="768" alt="Screenshot (176)" src="https://github.com/user-attachments/assets/29a23507-2835-43dc-b5b5-52a68dfdd981" />
+
+
+## Achievement 
+<img width="1366" height="768" alt="Screenshot (177)" src="https://github.com/user-attachments/assets/8633a78b-6d31-4a19-961a-c6b5d32abbf3" />
+
+## Achievement 
+
+<img width="1366" height="768" alt="Screenshot (178)" src="https://github.com/user-attachments/assets/71928473-07d6-45f3-84f9-57095ab8bba0" />
+
+
+## Certificate 
+<img width="1366" height="768" alt="Screenshot (174)" src="https://github.com/user-attachments/assets/bc23860e-edc2-4455-9c98-5d78df9d17f4" />
